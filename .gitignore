@@ -8,3 +8,12 @@ Thumbs.db
 # Editor files
 .vscode/settings.json
 *.swp
+
+# Local-only copy of the Claude artifact (strategy playbook) — not part of the live site, not for git
+consultive-market-playbook.html
+
+# Internal website expansion plan: local only, not for the live site or git
+website-plan/
+
+# Website source, Oxygen export blocks and previews: local only, not for the live GitHub Pages site
+site/
